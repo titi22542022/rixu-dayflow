@@ -1,0 +1,29 @@
+{
+  "id": "./index.html",
+  "name": "日序智排 · 把时间留给重要的事",
+  "short_name": "日序",
+  "description": "把待办任务自动放进日历。支持智能排程、专注记录、离线使用和手机日历提醒。",
+  "lang": "zh-CN",
+  "start_url": "./index.html?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "browser"],
+  "orientation": "any",
+  "background_color": "#f2f0e9",
+  "theme_color": "#f2f0e9",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {"src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ],
+  "shortcuts": [
+    {"name": "写下一件事", "short_name": "新建任务", "url": "./index.html?action=new-task", "icons": [{"src": "./icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "回到今天", "short_name": "今天", "url": "./index.html?action=today", "icons": [{"src": "./icons/icon-192.png", "sizes": "192x192"}]}
+  ],
+  "screenshots": [
+    {"src": "./assets/preview-desktop.png", "sizes": "1440x1000", "type": "image/png", "form_factor": "wide", "label": "日序智排桌面日程"},
+    {"src": "./assets/preview-mobile.png", "sizes": "390x844", "type": "image/png", "form_factor": "narrow", "label": "日序智排手机日程"}
+  ]
+}

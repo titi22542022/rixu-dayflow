@@ -8,10 +8,8 @@
 
 ## 在线体验
 
-公开地址将在部署后填写。项目同时提供：
-
-- `index.html`：完整产品，可直接使用。
-- `showcase.html`：产品设计与技术说明，适合个人主页和作品集入口。
+- **[打开日序智排](https://titi22542022.github.io/rixu-dayflow/)**：完整产品，可直接使用。
+- **[查看产品设计与技术说明](https://titi22542022.github.io/rixu-dayflow/showcase.html)**：适合个人主页和作品集入口。
 - [`docs/PRODUCT_CASE.md`](docs/PRODUCT_CASE.md)：两分钟面试讲述稿、产品决策与追问清单。
 - [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md)：GitHub Pages、自定义域名和阿里云部署步骤。
 
